@@ -7,7 +7,7 @@
 
 ## Cite this
 
-> Anwari, A. (2025). *Sentinel-1 Soil Moisture Estimation* (v1.0). Zenodo.
+> aanwari. (2025). *Sentinel-1 Soil Moisture Estimation* (v1.0). Zenodo.
 > https://doi.org/10.5281/zenodo.15265174
 
 <img align="lift" src="Doc/Sentinel1SMBanner.gif" width="%100">
