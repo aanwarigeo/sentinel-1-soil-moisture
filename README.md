@@ -5,19 +5,33 @@
 [![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
 [![Release](https://img.shields.io/badge/release-v1.0-brightgreen.svg)](https://github.com/aanwarigeo/sentinel-1-soil-moisture/releases/tag/1.0)
 
+## Cite this
 
+> Anwari, A. (2025). *Sentinel-1 Soil Moisture Estimation* (v1.0). Zenodo.
+> https://doi.org/10.5281/zenodo.15265174
 
 <img align="lift" src="Doc/Sentinel1SMBanner.gif" width="%100">
 
 ## Overview
 
-This repository outlines a step-by-step workflow for estimating soil moisture at the field scale using Sentinel-1 Ground Range Detected (GRD) Synthetic Aperture Radar (SAR) data. The approach combines the Dual-Polarization Radar Vegetation Index (DpRVI<sub>c</sub>) with a change detection-based algorithm (CDA) for better accuracy during cropping period.
+**Finding: fields under no-tillage held 16% more soil moisture than fields under conventional tillage**,
+measured at field scale over rainfed agriculture in Morocco from Sentinel-1 radar alone, with no soil
+sensors in the field.
 
-For a detailed explanation of the methodology, please refer to the research paper by [Bhogapurapu et al. (2022)](https://doi.org/10.1016/j.asr.2022.03.019).
+This repository is the full workflow that produced that number, written so you can rerun it over your own
+region. It estimates field-scale soil moisture from Sentinel-1 Ground Range Detected (GRD) SAR by combining
+the Dual-Polarization Radar Vegetation Index (DpRVI<sub>c</sub>) with a change-detection algorithm (CDA),
+which holds accuracy through the cropping period when vegetation would otherwise distort the backscatter
+signal.
 
-### Key Findings
+**Validation:** correlation r = 0.75 against in-situ measurements, RMSE 0.095 m³ m⁻³.
 
-**Model Performance**: Correlation coefficient (r) = 0.75, RMSE = 0.095 m<sup>3</sup> m<sup>-3</sup>.
+**What this does not tell you.** The method estimates *relative* soil moisture from backscatter change. The
+conversion to volumetric soil moisture depends on field capacity and wilting point values measured on the
+ground, so applying it to a new region requires those values or a defensible substitute. Results are
+field-scale, and single-pixel values at 10 m carry noise that the field average does not.
+
+Method background: [Bhogapurapu et al. (2022)](https://doi.org/10.1016/j.asr.2022.03.019).
 
 ---
 
