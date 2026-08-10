@@ -1,9 +1,8 @@
 # Sentinel-1 Soil Moisture Estimation <img align="right" src="Doc/sentinel-1.jpg" width="250">
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15265174.svg)](https://doi.org/10.5281/zenodo.15265174)
-[![License: GPL 3.0](https://img.shields.io/badge/License-GPL%203.0-blue.svg)](LICENSE)
-[![Open Source Love](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
-[![Release](https://img.shields.io/badge/release-v1.0-brightgreen.svg)](https://github.com/aanwarigeo/sentinel-1-soil-moisture/releases/tag/1.0)
+[![License](https://img.shields.io/github/license/aanwarigeo/sentinel-1-soil-moisture)](LICENSE)
+[![Release](https://img.shields.io/github/v/release/aanwarigeo/sentinel-1-soil-moisture)](https://github.com/aanwarigeo/sentinel-1-soil-moisture/releases/latest)
 
 ## Cite this
 
