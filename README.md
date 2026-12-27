@@ -14,8 +14,8 @@
 ## Overview
 
 **Finding: fields under no-tillage held 16% more soil moisture than fields under conventional tillage**,
-measured at field scale over rainfed agriculture in Morocco from Sentinel-1 radar alone, with no soil
-sensors in the field.
+measured at field scale over rainfed agriculture in Morocco from Sentinel-1 radar and checked against
+soil moisture measurements on the ground.
 
 This repository is the full workflow that produced that number, written so you can rerun it over your own
 region. It estimates field-scale soil moisture from Sentinel-1 Ground Range Detected (GRD) SAR by combining
